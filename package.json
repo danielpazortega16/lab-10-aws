@@ -1,0 +1,9 @@
+{
+  "name": "aws-tarea",
+  "version": "1.0.0",
+  "description": "Prueba para CodePipeline",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
